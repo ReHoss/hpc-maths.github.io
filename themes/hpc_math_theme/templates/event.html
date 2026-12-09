@@ -27,7 +27,7 @@
     </div>
 </section>
 
-<script type="text/javascript" src="{{ SITEURL }}/theme/js/event_ics.js" ></script>
+<script type="text/javascript" src="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/js/event_ics.js" ></script>
 <script>
 add_ics_link( document.getElementsByClassName('ics')[0], "{{ page.title }}", "{{ page.date.strftime('%Y%m%dT%H%M00') }}", "{{ page.date.strftime('%Y%m%dT%H%M00') }}", "{{ page.place }}", "{{ page.speaker }}", "{{ SITEURL }}/{{ page.url }}" );
 </script>
